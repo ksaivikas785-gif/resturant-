@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Slice House | Pizza & Fast Food</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                Slice<span>House</span>
+            </a>
+
+            <nav class="navbar">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <button class="cart-button" id="cartButton">
+                🛒 Cart
+                <span id="cartCount">0</span>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <p class="small-title">
+                        WELCOME TO SLICE HOUSE
+                    </p>
+
+                    <h1>
+                        Fresh Pizza.
+                        <br>
+                        Fast & Delicious.
+                    </h1>
+
+                    <p class="hero-description">
+                        Delicious pizzas, juicy burgers and your favorite
+                        fast food — freshly prepared and delivered to you.
+                    </p>
+
+                    <a href="#menu" class="primary-button">
+                        Explore Menu
+                    </a>
+
+                </div>
+
+
+                <div class="hero-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1000&q=85"
+                        alt="Fresh Pizza"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= MENU ================= -->
+
+        <section class="menu-section" id="menu">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="small-title">
+                        OUR MENU
+                    </p>
+
+                    <h2>
+                        Choose Your Favorite
+                    </h2>
+
+                    <p>
+                        Freshly prepared food made for every craving.
+                    </p>
+
+                </div>
+
+
+                <!-- CATEGORY BUTTONS -->
+
+                <div class="category-buttons">
+
+                    <button
+                        class="category-button active"
+                        data-category="all">
+                        All
+                    </button>
+
+                    <button
+                        class="category-button"
+                        data-category="pizza">
+                        Pizza
+                    </button>
+
+                    <button
+                        class="category-button"
+                        data-category="burger">
+                        Burgers
+                    </button>
+
+                    <button
+                        class="category-button"
+                        data-category="fries">
+                        Fries
+                    </button>
+
+                    <button
+                        class="category-button"
+                        data-category="sandwich">
+                        Sandwiches
+                    </button>
+
+                    <button
+                        class="category-button"
+                        data-category="pasta">
+                        Pasta
+                    </button>
+
+                    <button
+                        class="category-button"
+                        data-category="chicken">
+                        Chicken
+                    </button>
+
+                    <button
+                        class="category-button"
+                        data-category="dessert">
+                        Desserts
+                    </button>
+
+                </div>
+
+
+                <!-- ================= FOOD GRID ================= -->
+
+                <div class="food-grid">
+
+
+                    <!-- 1. MARGHERITA -->
+
+                    <article
+                        class="food-card"
+                        data-category="pizza">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=85"
+                            alt="Margherita Pizza"
+                        >
+
+                        <div class="food-info">
+
+                            <h3>
+                                Margherita Pizza
+                            </h3>
+
+                            <p>
+                                Fresh tomato sauce, mozzarella and basil.
+                            </p>
+
+                            <div class="food-bottom">
+
+                                <strong>
+                                    ₹299
+                                </strong>
+
+                                <button
+                                    class="add-button"
+                                    data-name="Margherita Pizza"
+                                    data-price="299">
+                                    Add
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 2. PEPPERONI -->
+
+                    <article
+                        class="food-card"
+                        data-category="pizza">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=700&q=85"
+                            alt="Pepperoni Pizza"
+                        >
+
+                        <div class="food-info">
+
+                            <h3>
+                                Pepperoni Pizza
+                            </h3>
+
+                            <p>
+                                Classic pepperoni with melted mozzarella.
+                            </p>
+
+                            <div class="food-bottom">
+
+                                <strong>
+                                    ₹399
+                                </strong>
+
+                                <button
+                                    class="add-button"
+                                    data-name="Pepperoni Pizza"
+                                    data-price="399">
+                                    Add
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 3. BURGER -->
+
+                    <article
+                        class="food-card"
+                        data-category="burger">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=85"
+                            alt="Cheese Burger"
+                        >
+
+                        <div class="food-info">
+
+                            <h3>
+                                Classic Cheese Burger
+                            </h3>
+
+                            <p>
+                                Juicy patty, cheese, lettuce and special sauce.
+                            </p>
+
+                            <div class="food-bottom">
+
+                                <strong>
+                                    ₹249
+                                </strong>
+
+                                <button
+                                    class="add-button"
+                                    data-name="Classic Cheese Burger"
+                                    data-price="249">
+                                    Add
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 4. FRIES -->
+
+                    <article
+                        class="food-card"
+                        data-category="fries">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85"
+                            alt="French Fries"
+                        >
+
+                        <div class="food-info">
+
+                            <h3>
+                                Crispy French Fries
+                            </h3>
+
+                            <p>
+                                Golden crispy fries with a pinch of seasoning.
+                            </p>
+
+                            <div class="food-bottom">
+
+                                <strong>
+                                    ₹129
+                                </strong>
+
+                                <button
+                                    class="add-button"
+                                    data-name="Crispy French Fries"
+                                    data-price="129">
+                                    Add
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 5. SANDWICH -->
+
+                    <article
+                        class="food-card"
+                        data-category="sandwich">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=85"
+                            alt="Chicken Sandwich"
+                        >
+
+                        <div class="food-info">
+
+                            <h3>
+                                Chicken Sandwich
+                            </h3>
+
+                            <p>
+                                Grilled chicken, fresh vegetables and sauce.
+                            </p>
+
+                            <div class="food-bottom">
+
+                                <strong>
+                                    ₹219
+                                </strong>
+
+                                <button
+                                    class="add-button"
+                                    data-name="Chicken Sandwich"
+                                    data-price="219">
+                                    Add
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 6. PASTA -->
+
+                    <article
+                        class="food-card"
+                        data-category="pasta">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=85"
+                            alt="Creamy Pasta"
+                        >
+
+                        <div class="food-info">
+
+                            <h3>
+                                Creamy Pasta
+                            </h3>
+
+                            <p>
+                                Creamy pasta with herbs and parmesan.
+                            </p>
+
+                            <div class="food-bottom">
+
+                                <strong>
+                                    ₹279
+                                </strong>
+
+                                <button
+                                    class="add-button"
+                                    data-name="Creamy Pasta"
+                                    data-price="279">
+                                    Add
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 7. CHICKEN -->
+
+                    <article
+                        class="food-card"
+                        data-category="chicken">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=700&q=85"
+                            alt="Chicken Wings"
+                        >
+
+                        <div class="food-info">
+
+                            <h3>
+                                Spicy Chicken Wings
+                            </h3>
+
+                            <p>
+                                Crispy chicken wings with spicy house sauce.
+                            </p>
+
+                            <div class="food-bottom">
+
+                                <strong>
+                                    ₹329
+                                </strong>
+
+                                <button
+                                    class="add-button"
+                                    data-name="Spicy Chicken Wings"
+                                    data-price="329">
+                                    Add
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- 8. DESSERT -->
+
+                    <article
+                        class="food-card"
+                        data-category="dessert">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=85"
+                            alt="Chocolate Dessert"
+                        >
+
+                        <div class="food-info">
+
+                            <h3>
+                                Chocolate Dessert
+                            </h3>
+
+                            <p>
+                                Rich chocolate dessert for the perfect finish.
+                            </p>
+
+                            <div class="food-bottom">
+
+                                <strong>
+                                    ₹179
+                                </strong>
+
+                                <button
+                                    class="add-button"
+                                    data-name="Chocolate Dessert"
+                                    data-price="179">
+                                    Add
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section
+            class="about-section"
+            id="about">
+
+            <div class="container about-content">
+
+                <div>
+
+                    <p class="small-title">
+                        ABOUT SLICE HOUSE
+                    </p>
+
+                    <h2>
+                        Good Food.
+                        <br>
+                        Good Moments.
+                    </h2>
+
+                </div>
+
+
+                <div>
+
+                    <p>
+                        At Slice House, we believe great food should
+                        be fresh, delicious and simple.
+                    </p>
+
+                    <p>
+                        From crispy pizzas to juicy burgers and
+                        satisfying pasta, everything is prepared
+                        with quality ingredients and plenty of flavor.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
+        <section
+            class="contact-section"
+            id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="small-title">
+                        GET IN TOUCH
+                    </p>
+
+                    <h2>
+                        Visit Slice House
+                    </h2>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+
+                    <div class="contact-card">
+
+                        <span>
+                            📍
+                        </span>
+
+                        <h3>
+                            Location
+                        </h3>
+
+                        <p>
+                            123 Food Street, Your City
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-card">
+
+                        <span>
+                            📞
+                        </span>
+
+                        <h3>
+                            Phone
+                        </h3>
+
+                        <p>
+                            +91 98765 43210
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-card">
+
+                        <span>
+                            🕒
+                        </span>
+
+                        <h3>
+                            Opening Hours
+                        </h3>
+
+                        <p>
+                            11:00 AM – 11:00 PM
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= CART OVERLAY ================= -->
+
+    <div
+        class="cart-overlay"
+        id="cartOverlay">
+    </div>
+
+
+    <!-- ================= CART ================= -->
+
+    <aside
+        class="cart-panel"
+        id="cartPanel">
+
+
+        <div class="cart-header">
+
+            <h2>
+                Your Cart
+            </h2>
+
+            <button
+                id="closeCart"
+                aria-label="Close cart">
+                ×
+            </button>
+
+        </div>
+
+
+        <div
+            class="cart-items"
+            id="cartItems">
+
+            <p class="empty-cart">
+                Your cart is empty.
+            </p>
+
+        </div>
+
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+
+                <span>
+                    Total
+                </span>
+
+                <strong id="cartTotal">
+                    ₹0
+                </strong>
+
+            </div>
+
+            <button
+                class="checkout-button"
+                id="checkoutButton">
+                Place Order
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ================= ORDER MODAL ================= -->
+
+    <div
+        class="modal-overlay"
+        id="orderModal">
+
+
+        <div class="order-modal">
+
+            <button
+                class="modal-close"
+                id="closeModal"
+                aria-label="Close">
+                ×
+            </button>
+
+
+            <h2>
+                Complete Your Order
+            </h2>
+
+            <p>
+                Enter your details and we'll prepare your order.
+            </p>
+
+
+            <form id="orderForm">
+
+
+                <label for="customerName">
+                    Name
+                </label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Your name"
+                    required
+                >
+
+
+                <label for="customerPhone">
+                    Phone
+                </label>
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="Your phone number"
+                    required
+                >
+
+
+                <label for="customerAddress">
+                    Delivery Address
+                </label>
+
+                <textarea
+                    id="customerAddress"
+                    placeholder="Enter your delivery address"
+                    required>
+                </textarea>
+
+
+                <button
+                    type="submit"
+                    class="primary-button full-button">
+                    Confirm Order
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div>
+
+                    <h2 class="logo">
+                        Slice<span>House</span>
+                    </h2>
+
+                    <p>
+                        Pizza, burgers and fast food made fresh.
+                    </p>
+
+                </div>
+
+
+                <p>
+                    © 2026 Slice House. All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
